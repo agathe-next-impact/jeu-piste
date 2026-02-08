@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app:*)",
+      "Bash(npm install:*)",
+      "Bash(dir:*)",
+      "Bash(npx next build:*)",
+      "Bash(timeout 15 npx next dev:*)"
+    ]
+  }
+}
